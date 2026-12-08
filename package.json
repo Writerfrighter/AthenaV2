@@ -14,7 +14,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@azure/cosmos": "^4.10.2",
+    "@azure/cosmos": "^4.10.3",
     "@azure/identity": "^4.14.1",
     "@tanstack/react-table": "9.3.1",
     "bcryptjs": "^3.0.3",
@@ -26,7 +26,7 @@
     "lucide-react": "^1.87.0",
     "mssql": "^12.8.4",
     "mysql2": "^3.26.1",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "next-auth": "5.0.0-beta.32",
     "next-themes": "^0.4.6",
     "papaparse": "^5.7.1",
@@ -59,7 +59,9 @@
     "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
     "eslint-config-next": "16.5.0",
-    "fake-indexeddb": "^6.2.8",
+    "fake-indexeddb": "^6.2.9",
+    "eslint-config-next": "16.4.6",
+    "fake-indexeddb": "^6.2.9",
     "happy-dom": "^21.0.4",
     "serwist": "^9.6.0",
     "shadcn": "^4.24.0",
